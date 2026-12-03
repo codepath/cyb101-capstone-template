@@ -4,14 +4,15 @@ Your team's private repo for the capstone. One person sets it up; everyone works
 
 ## Set up (one person, at Milestone 1)
 
-1. Click **Use this template → Create a new repository**.
+1. Sign in to GitHub. At the top right of the template page, click the green **Use this template** button, then **Create a new repository**.
 2. Name it `cyb101-capstone` and choose **Private**. Click **Create repository**.
-3. Go to **Settings → Collaborators → Add people**, and add each teammate and `codepathreview`.
+3. Click the **Settings** tab, then **Collaborators** in the left sidebar, then **Add people** (GitHub may ask for your password first). Add each teammate and `codepathreview`. Teammates accept the invite from their email or GitHub notifications.
 
 ## For each milestone
 
 1. On the milestone page, copy the **answer template**.
 2. Go to the repo's main page and click **Add file → Create new file**.
 3. Name the file exactly as the milestone page says, for example `answers/milestone-1.md`. Typing `answers/` creates the folder, or adds to it if it's already there. Check that the path above the editor shows the folder name `answers` only once.
-4. Paste the template, fill in every field as a team, and click **Commit changes**.
-5. One person submits the repo's link on the course portal for the team.
+4. Paste the template and fill in every field as a team, replacing the text in square brackets.
+5. Click **Commit changes…**, keep **Commit directly to the `main` branch** selected, then click **Commit changes** again. To edit the file later, open it, click the pencil icon (**Edit this file**), and commit the same way.
+6. One person copies the repo's link from the browser's address bar on the repo's main page (not the file or the `answers` folder), and submits it on the course portal for the team.
