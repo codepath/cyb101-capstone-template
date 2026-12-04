@@ -2,7 +2,7 @@
 
 Your team's private repo for the capstone. One person sets it up; everyone works in it.
 
-## Set up (one person, at Milestone 1)
+## Set up (one person, once)
 
 1. Sign in to GitHub. At the top right of the template page, click the green **Use this template** button, then **Create a new repository**.
 2. Name it `cyb101-capstone` and choose **Private**. Click **Create repository**.
